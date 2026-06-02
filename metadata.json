@@ -1,0 +1,6 @@
+{
+  "name": "Ammonia Properties",
+  "description": "Offline Thermodynamic Properties calculator for Ammonia (NH3) with temperature and pressure saturation tables.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
